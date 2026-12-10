@@ -2,7 +2,13 @@
 
 ### SOC Analyst | Cybersecurity Practitioner | CTF Enthusiast
 
-I'm an aspiring cybersecurity professional passionate about security operations, threat detection, network security, and incident response. I enjoy learning through hands-on cybersecurity labs, investigating security incidents, analyzing logs, identifying vulnerabilities, and documenting technical findings. Currently building my skills in **Security Operations (SOC), SIEM, Network Security, Threat Detection, and Incident Response.**
+I'm an aspiring cybersecurity professional passionate about security operations, threat detection, network security, and incident response. 
+
+I enjoy learning through hands-on cybersecurity labs, investigating security incidents, analyzing logs, identifying vulnerabilities, and documenting technical findings. 
+
+Currently building my skills in **Security Operations (SOC), SIEM, Network Security, Threat Detection, and Incident Response. 
+
+**
 ---
 
 ### Areas of Interest
