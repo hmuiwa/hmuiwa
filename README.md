@@ -1,111 +1,136 @@
-# Hi, I'm Haron Muiwa 👋
+# 👋 Hi, I'm Haron Muiwa
 
-### SOC Analyst | Cybersecurity Practitioner | CTF Enthusiast
+### 🛡️ Aspiring SOC Analyst | Cybersecurity Practitioner | CTF Enthusiast
 
-I'm an aspiring cybersecurity professional passionate about security operations, threat detection, network security, and incident response. 
+<p align="left">
+  <img src="https://img.shields.io/badge/Focus-Security%20Operations-00A67E?style=for-the-badge&logo=shield&logoColor=white" />
+  <img src="https://img.shields.io/badge/Interest-Threat%20Detection-1677FF?style=for-the-badge&logo=target&logoColor=white" />
+  <img src="https://img.shields.io/badge/Community-CTF%20Player-black?style=for-the-badge&logo=hackthebox&logoColor=white" />
+</p>
 
-I enjoy learning through hands-on cybersecurity labs, investigating security incidents, analyzing logs, identifying vulnerabilities, and documenting technical findings. 
+I'm an aspiring cybersecurity professional passionate about **Security Operations, Threat Detection, Network Security, and Incident Response**.
 
-Currently building my skills in **Security Operations (SOC), SIEM, Network Security, Threat Detection, and Incident Response. 
+I enjoy learning by doing — investigating security incidents, analyzing logs, exploring network traffic, identifying vulnerabilities, solving CTF challenges, and building practical cybersecurity labs.
 
-**
----
+Currently strengthening my skills in **SOC operations, SIEM technologies, Windows and Linux security, threat intelligence, and incident investigation.**
 
-### Areas of Interest
-
-- Security Operations Center (SOC)
-- Security Monitoring and Log Analysis
-- Threat Detection and Intelligence
-- Incident Response and Digital Forensics
-- Network Security and Traffic Analysis
-- Vulnerability Assessment and Penetration Testing
-- Linux and Windows Security
-
-### 🛠️ Technical Skills & Tools
-
-**Security Monitoring & Analysis**
-
-![Wazuh](https://img.shields.io/badge/Wazuh-609926?style=flat&logo=wazuh&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-
-**Network Security & Reconnaissance**
-
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat)
-![Gobuster](https://img.shields.io/badge/Gobuster-333333?style=flat)
-![TCPdump](https://img.shields.io/badge/TCPdump-333333?style=flat)
-
-**Web Security & Vulnerability Assessment**
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white)
-![SQLmap](https://img.shields.io/badge/SQLmap-333333?style=flat)
-
-**Operating Systems & Virtualization**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
-
-**Other Technologies**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+- 🔭 Working on: Security monitoring and SOC home lab projects.
+- 🌱 Learning: Splunk, Windows Event Analysis, Network Security & Threat Detection.
+- 🔐 Practicing: TryHackMe, Hack The Box & CTF challenges.
+- 📝 Interested in: Security research, technical documentation & digital forensics.
+- 🎯 Career Goal: Growing into a Security Operations Center (SOC) Analyst.
 
 ---
 
-### 🔬 Featured Projects & Investigations
+## 🧰 Technical Skills & Technologies
 
-**1. Fake CAPTCHA Malware Investigation – ClickFix / Lumma Stealer**
-- Investigated a fake CAPTCHA attack and suspected malware delivery.
+### 🔍 Security Monitoring & SIEM
+<p>
+  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wazuh-609926?style=for-the-badge&logo=wazuh&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows%20Event%20Logs-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
+
+### 🌐 Network Security & Reconnaissance
+<p>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gobuster-333333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TCPdump-333333?style=for-the-badge"/>
+</p>
+
+### 🕵️ Web Security & Vulnerability Assessment
+<p>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLmap-333333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
+</p>
+
+### 💻 Operating Systems & Virtualization
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
+</p>
+
+### ⚙️ Programming & Development
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white"/>
+</p>
+
+---
+
+## 🚀 Featured Projects & Security Investigations
+
+I believe practical experience is one of the best ways to develop cybersecurity skills. Here are some areas I've been exploring:
+
+### 01. 🛡️ SOC Home Lab – Splunk & Windows Event Monitoring
+- Setting up an Ubuntu-based Splunk environment.
+- Configuring Windows log collection using Universal Forwarder.
+- Monitoring Windows Security Event IDs.
+- Investigating successful and failed authentication events.
+- Practicing security monitoring and incident investigation.
+
+### 02. 🔬 ClickFix Malware Investigation – Lumma Stealer
+- Investigated a fake CAPTCHA-based malware delivery technique.
+- Examined PowerShell execution and suspicious activity.
 - Analyzed Indicators of Compromise (IOCs).
-- Examined PowerShell execution, malware downloads and C2 communication.
-- Explored SIEM monitoring and defensive detection strategies.
+- Explored command-and-control communication.
+- Studied defensive detection and mitigation strategies.
 
-**2. Cybersecurity Home Lab**
-- Built a virtual cybersecurity environment using Oracle VirtualBox.
-- Deployed Kali Linux and Windows Server.
-- Configured virtual networking and practiced system administration.
-- Established a controlled environment for security testing.
+### 03. 🐧 Linux Security & Privilege Escalation Lab
+- Building controlled Linux security testing environments.
+- Exploring Linux permissions and SUID configurations.
+- Investigating scheduled tasks and misconfigurations.
+- Practicing vulnerability identification and documentation.
 
-**3. Security Monitoring & Log Analysis**
-- Practiced analyzing authentication and system logs.
-- Explored Wazuh SIEM capabilities.
-- Investigated suspicious activities and potential security indicators.
-- Developed foundational security monitoring and incident investigation skills.
-
----
-
-### 🏆 Training & Certifications
-
-- Cyber Shujaa – Security Analyst Training (2026)
-- IBM SkillsBuild – Cybersecurity Fundamentals (2024)
-- ICT Authority Kenya & Salaam Technologies – Cybersecurity and Emerging Technologies Awareness Training (2026)
-- Cisco Ethical Hacker
-- Cisco Networking Basics
-- Cisco Learn-A-Thon 2026
-- ISC2 Candidate
+### 04. 🌐 Network Security & Penetration Testing
+- Conducting network reconnaissance using Nmap.
+- Exploring web application vulnerabilities.
+- Practicing directory enumeration and traffic analysis.
+- Documenting findings and security recommendations.
 
 ---
 
-### 💻 Cybersecurity Learning Platforms
+## 🏆 Training & Certifications
 
-- [TryHackMe](https://tryhackme.com/)
-- [Hack The Box](https://www.hackthebox.com/)
-
-Continuously learning through practical labs, CTF challenges, security investigations, and technical documentation.
-
----
-
-### 📫 Let's Connect
-
-- **Email:** hmuiwa33@gmail.com
-- **LinkedIn:** [Connect with me](https://linkedin.com/haronmuiwa)
-- **GitHub:** You're already here!
+| Training / Certification | Year |
+|---|---|
+| Cyber Shujaa – Security Analyst Training | 2026 |
+| Cisco Ethical Hacker | 2026 |
+| Cisco Learn-A-Thon | 2026 |
+| ISC2 Candidate | 2026 |
+| ICT Authority Kenya – Cybersecurity Awareness Training | 2026 |
+| IBM SkillsBuild – Cybersecurity Fundamentals | 2024 |
+| Cisco Networking Basics | 2026 |
 
 ---
 
-*"Learning, investigating, documenting, and building towards a career in cybersecurity."*
+## 🎯 Cybersecurity Learning Platforms
 
+<p align="left">
+  <a href="https://tryhackme.com/">
+    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+  </a>
+  <a href="https://www.hackthebox.com/">
+    <img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+  </a>
+</p>
 
+I continuously improve my skills through hands-on labs, CTF competitions, cybersecurity challenges, and technical research.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hmuiwa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hmuiwa&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://st
