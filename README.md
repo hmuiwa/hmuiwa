@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Haron Muiwa
 
-### 🛡️ Aspiring SOC Analyst | Cybersecurity Practitioner | CTF Enthusiast
+### 🛡️SOC Analyst | Cybersecurity Practitioner | CTF Enthusiast
 
 <p align="left">
   <img src="https://img.shields.io/badge/Focus-Security%20Operations-00A67E?style=for-the-badge&logo=shield&logoColor=white" />
@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Community-CTF%20Player-black?style=for-the-badge&logo=hackthebox&logoColor=white" />
 </p>
 
-I'm an aspiring cybersecurity professional passionate about **Security Operations, Threat Detection, Network Security, and Incident Response**.
+I'm a cybersecurity professional passionate about **Security Operations, Threat Detection, Network Security, and Incident Response**.
 
 I enjoy learning by doing — investigating security incidents, analyzing logs, exploring network traffic, identifying vulnerabilities, solving CTF challenges, and building practical cybersecurity labs.
 
